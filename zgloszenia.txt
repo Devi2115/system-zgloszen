@@ -1,0 +1,3 @@
+Ola | Sieć | Wysoki | Brak internetu | Sala: 203
+Kuba | Sprzęt | Niski | Nie działa mysz | Sala: 108
+Maja | Drukarka | Średni | Zacięty papier w podajniku | Sala: 15

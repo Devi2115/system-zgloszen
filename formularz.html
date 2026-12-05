@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <title>Dodaj zgłoszenie</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1>Nowe zgłoszenie</h1>
+  <form action="/zapisz" method="POST">
+    <label>Nick
+      <input name="nick" placeholder="np. CyberLis" required>
+    </label>
+    <label>Kategoria
+      <select name="kategoria">
+        <option>Sprzęt</option>
+        <option>Oprogramowanie</option>
+        <option>Sieć</option>
+        <option>Drukarka</option>
+        <option>Inne</option>
+      </select>
+    </label>
+    <label>Priorytet
+      <select name="priorytet">
+        <option>Niski</option>
+        <option>Średni</option>
+        <option>Wysoki</option>
+      </select>
+    </label>
+    <label>Opis problemu
+      <textarea name="opis" rows="4" placeholder="Opisz krótko usterkę..." required></textarea>
+    </label>
+    <label>Numer sali
+      <input name="sala" placeholder="np. 203" required>
+    </label>
+    <button type="submit">Wyślij</button>
+  </form>
+  <p><a href="/">Wróć do menu</a></p>
+</body>
+</html>
